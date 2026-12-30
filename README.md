@@ -1,97 +1,85 @@
+<div align="center">
 
-# 👋 Hi, I'm Aswin Mankara!
+<img src="assets/header.svg" alt="Aswin Mankara, Electronics and Communication Engineer" width="100%">
 
-### Electronics & Communication Engineer | Embedded Systems | Robotics | IoT | AI
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Embedded+Firmware+Development;Robotics+%26+Motion+Control;Real-Time+Operating+Systems;AI+%26+Computer+Vision" alt="Areas of focus">
 
-<p align="center">
-  <a href="https://aswin-mankara.github.io/aswin-mankara/">
-    🚀 VIEW MY ANIMATED ENGINEERING PORTFOLIO
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://aswin-mankara.github.io/aswin-mankara/)
+[![Projects](https://img.shields.io/badge/PROJECTS-101820?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/aswin-mankara?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge)](https://www.linkedin.com/in/aswin-mankara-334146275/)
 
-## 🚀 About Me
-
-- 🎓 Electronics and Communication Engineer.
-- 🤖 Passionate about Robotics and Embedded Systems.
-- 💻 Interested in Artificial Intelligence and Computer Vision.
-- 🔌 Working with ESP32, Arduino and STM32.
-- 🌐 Exploring IoT, automation and smart hardware.
-- 🛠️ Building real-world engineering projects.
-
-## 💻 Technical Skills
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,arduino" />
-</p>
-
-### Embedded Systems
-
-<p>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
-<img src="https://img.shields.io/badge/8051-Microcontroller-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FreeRTOS-Embedded-green?style=for-the-badge" />
-</p>
-
-### Software & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,opencv,linux" />
-</p>
-
-## 🤖 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| HERA AI Robot | AI-powered robotic assistant | ESP32-S3, UART |
-| PLUTO Smart Rover | Wi-Fi obstacle-avoiding rover | ESP32 |
-| Gesture Controlled Robotic Arm | Hand gesture-controlled arm | Arduino, Python, MediaPipe |
-| Self-Balancing Robot | Two-wheel balancing robot | Arduino, MPU6050 |
-| Smart Soil Monitoring | IoT soil monitoring | ESP32, Sensors |
-
-## 📚 Currently Learning
-
-- UART DMA
-- RS-485 Modbus RTU
-- CAN Bus
-- FreeRTOS
-- Advanced Robotics
-- Computer Vision
-- AI-powered Embedded Systems
-
-## 📊 GitHub Statistics
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aswin-mankara&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswin-mankara&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=aswin-mankara&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🌐 Connect With Me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/aswin-mankara-334146275/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://github.com/aswin-mankara">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-</p>
+</div>
 
 ---
 
-<h3 align="center">💡 Innovate | Build | Experiment | Repeat</h3>
+## `01` // System Profile
 
-<p align="center">
-Thanks for visiting my GitHub profile! ⭐
-</p>
+> **Building intelligent hardware through electronics, embedded programming and engineering innovation.**
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
-</p>
+I am an Electronics and Communication Engineer who designs and develops practical engineering solutions.
+
+```yaml
+engineer : Aswin Mankara
+discipline : Electronics & Communication
+core : [Embedded Firmware, Digital Electronics, Hardware Interfacing]
+systems : [Robotics, Automation, IoT, Wireless Communication]
+intelligence : [Artificial Intelligence, Computer Vision]
+approach : Prototype real hardware for real-world problems
+```
+
+## `02` // Engineering Pipeline
+
+```mermaid
+flowchart LR
+    A["SENSE<br/>Sensors & Vision"] --> B["PROCESS<br/>ESP32 · STM32 · 8051"]
+    B --> C["CONNECT<br/>UART · SPI · I2C · CAN · Modbus"]
+    C --> D["ACT<br/>Robotics & Automation"]
+    D -. feedback .-> A
+```
+
+## `03` // Technology Matrix
+
+| Layer | Technologies |
+|:--|:--|
+| **Languages** | C · C++ · Python |
+| **Platforms** | ESP32 · STM32 · Arduino · 8051 |
+| **Real-Time** | FreeRTOS |
+| **Protocols** | UART · SPI · I2C · CAN Bus · Modbus RTU |
+| **Domains** | Embedded Systems · Robotics · IoT · AI · Automation |
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode,linux" alt="C, C++, Python, Arduino, Git, GitHub, VS Code, Linux">
+</div>
+
+## `04` // Flagship Project
+
+### 🤖 HERA: AI-Powered Robotic Assistant
+
+An intelligent robotic assistant built around ESP32 microcontrollers.
+
+| 🎙️ Voice | 🖐️ Touch | 🙂 Expression |
+|:-:|:-:|:-:|
+| Voice interaction | Touchscreen control | Expressive robotic interfaces |
+
+[![Open HERA](https://img.shields.io/badge/OPEN_HERA_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/aswin-mankara/HERA-AI-Robot)
+
+## `05` // Telemetry
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aswin-mankara&show_icons=true&hide_border=true&bg_color=06121D&title_color=00E5FF&icon_color=00E5FF&text_color=C8DCE8" alt="GitHub statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswin-mankara&layout=compact&hide_border=true&bg_color=06121D&title_color=00E5FF&text_color=C8DCE8" alt="Top languages">
+
+<img src="https://streak-stats.demolab.com?user=aswin-mankara&hide_border=true&background=06121D&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideNums=C8DCE8&currStreakNum=C8DCE8&sideLabels=C8DCE8&dates=8FB3C7" alt="Contribution streak">
+
+</div>
+
+---
+
+<div align="center">
+
+**⚡ ENGINEER THE FUTURE. BUILD THE IMPOSSIBLE. ⚡**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06121D,40:07516A,100:00D9FF&height=120&section=footer" alt="">
+
+</div>
