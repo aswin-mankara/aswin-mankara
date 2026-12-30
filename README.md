@@ -52,8 +52,6 @@ I am an Electronics and Communication Engineer who designs and develops practica
 
 <div align="center">
 
-**⚡ ENGINEER THE FUTURE. BUILD THE IMPOSSIBLE. ⚡**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06121D,40:07516A,100:00D9FF&height=120&section=footer" alt="">
+<img src="footer.svg" alt="Engineer the future. Build the impossible." width="100%">
 
 </div>
