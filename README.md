@@ -22,23 +22,11 @@ I am an Electronics and Communication Engineer who designs and develops practica
 
 ## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%94%81+02+%2F%2F+ENGINEERING+PIPELINE" alt="02 Engineering Pipeline">
 
-```mermaid
-flowchart LR
-    A["SENSE<br/>Sensors & Vision"] --> B["PROCESS<br/>ESP32 · STM32 · 8051"]
-    B --> C["CONNECT<br/>UART · SPI · I2C · CAN · Modbus"]
-    C --> D["ACT<br/>Robotics & Automation"]
-    D -. feedback .-> A
-```
+<img src="pipeline.svg" alt="Sense, process, connect and act pipeline" width="100%">
 
 ## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%A7%A9+03+%2F%2F+TECHNOLOGY+MATRIX" alt="03 Technology Matrix">
 
-| Layer | Technologies |
-|:--|:--|
-| **Languages** | C · C++ · Python |
-| **Platforms** | ESP32 · STM32 · Arduino · 8051 |
-| **Real-Time** | FreeRTOS |
-| **Protocols** | UART · SPI · I2C · CAN Bus · Modbus RTU |
-| **Domains** | Embedded Systems · Robotics · IoT · AI · Automation |
+<img src="matrix.svg" alt="Languages: C, C++, Python. Platforms: ESP32, STM32, Arduino, 8051. FreeRTOS. UART, SPI, I2C, CAN, Modbus RTU" width="100%">
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode,linux" alt="C, C++, Python, Arduino, Git, GitHub, VS Code, Linux">
@@ -46,13 +34,7 @@ flowchart LR
 
 ## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%9A%80+04+%2F%2F+FLAGSHIP+PROJECT" alt="04 Flagship Project">
 
-### 🤖 HERA: AI-Powered Robotic Assistant
-
-An intelligent robotic assistant built around ESP32 microcontrollers.
-
-| 🎙️ Voice | 🖐️ Touch | 🙂 Expression |
-|:-:|:-:|:-:|
-| Voice interaction | Touchscreen control | Expressive robotic interfaces |
+<img src="hera.svg" alt="HERA: ESP32-based AI robotic assistant with voice, touchscreen and expressive interfaces" width="100%">
 
 [![Open HERA](https://img.shields.io/badge/OPEN_HERA_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/aswin-mankara/HERA-AI-Robot)
 
