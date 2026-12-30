@@ -18,14 +18,7 @@
 
 I am an Electronics and Communication Engineer who designs and develops practical engineering solutions.
 
-```yaml
-engineer : Aswin Mankara
-discipline : Electronics & Communication
-core : [Embedded Firmware, Digital Electronics, Hardware Interfacing]
-systems : [Robotics, Automation, IoT, Wireless Communication]
-intelligence : [Artificial Intelligence, Computer Vision]
-approach : Prototype real hardware for real-world problems
-```
+<img src="profile.svg" alt="Aswin Mankara, Electronics and Communication: embedded firmware, digital electronics, interfacing, robotics, automation, IoT, wireless, AI and computer vision" width="100%">
 
 ## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%94%81+02+%2F%2F+ENGINEERING+PIPELINE" alt="02 Engineering Pipeline">
 
