@@ -67,8 +67,7 @@ An intelligent robotic assistant built around ESP32 microcontrollers.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aswin-mankara&show_icons=true&hide_border=true&bg_color=06121D&title_color=00E5FF&icon_color=00E5FF&text_color=C8DCE8" alt="GitHub statistics">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswin-mankara&layout=compact&hide_border=true&bg_color=06121D&title_color=00E5FF&text_color=C8DCE8" alt="Top languages">
+<img src="telemetry.svg" alt="Engineering focus radar" width="100%">
 
 <img src="https://streak-stats.demolab.com?user=aswin-mankara&hide_border=true&background=06121D&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideNums=C8DCE8&currStreakNum=C8DCE8&sideLabels=C8DCE8&dates=8FB3C7" alt="Contribution streak">
 
