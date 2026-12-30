@@ -4,7 +4,11 @@
 ### Electronics & Communication Engineer | Embedded Systems | Robotics | IoT | AI
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=ASWIN%20MANKARA&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Building%20Intelligent%20Hardware%20Solutions&descAlignY=65" width="100%" />
+  <img
+    src="./Animated%20Neon%20Hardware%20Solutions%20Banner.gif"
+    width="100%"
+    alt="Aswin Mankara - Animated Technology Banner"
+  />
 </p>
 
 ## 🚀 About Me
