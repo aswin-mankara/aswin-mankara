@@ -4,11 +4,9 @@
 ### Electronics & Communication Engineer | Embedded Systems | Robotics | IoT | AI
 
 <p align="center">
-  <img
-    src="./Animated%20Neon%20Hardware%20Solutions%20Banner.gif"
-    width="100%"
-    alt="Aswin Mankara - Animated Technology Banner"
-  />
+  <a href="https://aswin-mankara.github.io/aswin-mankara/">
+    🚀 VIEW MY ANIMATED ENGINEERING PORTFOLIO
+  </a>
 </p>
 
 ## 🚀 About Me
