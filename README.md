@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Aswin Mankara, Electronics and Communication Engineer" width="100%">
+<img src="header.svg" alt="Aswin Mankara, Electronics and Communication Engineer" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Embedded+Firmware+Development;Robotics+%26+Motion+Control;Real-Time+Operating+Systems;AI+%26+Computer+Vision" alt="Areas of focus">
 
