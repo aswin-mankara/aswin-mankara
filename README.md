@@ -1,45 +1,60 @@
-# 👋 Hi, I'm Aswin Mankara!
+# ⚡ ASWIN MANKARA | ENGINEERING PORTFOLIO
 
-![Typing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=00E5FF&center=true&vCenter=true&width=850&height=60&lines=Electronics+%26+Communication+Engineer;Embedded+Systems+Developer;Robotics+%26+IoT+Enthusiast;Exploring+Artificial+Intelligence;Building+Intelligent+Hardware+Solutions)
+![Circuit Engineering Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=900&height=65&lines=ELECTRONICS+%26+COMMUNICATION+ENGINEER;EMBEDDED+SYSTEMS+ENGINEER;MICROCONTROLLER+DEVELOPER;ROBOTICS+%26+AUTOMATION;IoT+%7C+ARTIFICIAL+INTELLIGENCE;DESIGNING+INTELLIGENT+HARDWARE)
 
-**Electronics & Communication Engineer | Embedded Systems | Robotics | IoT | AI**
+![Circuit Divider](https://capsule-render.vercel.app/api?type=rect&color=0:06121D,50:063B52,100:00CFE8&height=3&section=header)
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aswin-mankara.github.io/aswin-mankara/)
+**ELECTRONICS • EMBEDDED SYSTEMS • ROBOTICS • IoT • ARTIFICIAL INTELLIGENCE**
 
-[![Projects](https://img.shields.io/badge/VIEW_MY_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aswin-mankara?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/ENGINEERING_PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://aswin-mankara.github.io/aswin-mankara/)
 
----
-
-## 🚀 ABOUT ME
-
-- 🎓 Electronics and Communication Engineer.
-- 🔧 Passionate about embedded systems and hardware development.
-- 🤖 Interested in robotics, automation and intelligent systems.
-- 💻 Working with ESP32, Arduino and STM32.
-- 🌐 Exploring IoT, AI and computer vision.
-- 🛠️ Building practical engineering projects.
+[![GitHub Projects](https://img.shields.io/badge/PROJECT_DATABASE-101820?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/aswin-mankara?tab=repositories)
 
 ---
 
-## 💻 TECHNICAL SKILLS
+## ◈ 01 / ENGINEER PROFILE
 
-### Programming Languages
+> **Building intelligent hardware through electronics, embedded programming and engineering innovation.**
 
-![C](https://skillicons.dev/icons?i=c)
-![C++](https://skillicons.dev/icons?i=cpp)
-![Python](https://skillicons.dev/icons?i=python)
-![Arduino](https://skillicons.dev/icons?i=arduino)
+I am an Electronics and Communication Engineer interested in designing and developing practical engineering solutions.
 
-### Embedded Systems & Hardware
+My interests include:
 
-![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
+- ⚡ Embedded firmware and microcontroller programming.
+- 🔌 Digital electronics and hardware interfacing.
+- 🤖 Robotics, automation and intelligent systems.
+- 📡 Wireless communication and IoT.
+- 🧠 Artificial intelligence and computer vision.
+- 🛠️ Hardware prototyping and real-world engineering.
+
+---
+
+## ◈ 02 / TECHNICAL ENGINEERING STACK
+
+### ⚙️ Programming & Firmware
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![8051](https://img.shields.io/badge/8051-00599C?style=for-the-badge)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008080?style=for-the-badge)
-![IoT](https://img.shields.io/badge/IoT-00A6A6?style=for-the-badge)
 
-### Software & Development Tools
+### 🔬 Microcontrollers & Embedded Platforms
+
+![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=00E5FF)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![8051](https://img.shields.io/badge/8051-MICROCONTROLLER-0066CC?style=for-the-badge)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008080?style=for-the-badge)
+
+### 🔌 Engineering Domains
+
+![Embedded Systems](https://img.shields.io/badge/EMBEDDED_SYSTEMS-003B5C?style=for-the-badge)
+![Robotics](https://img.shields.io/badge/ROBOTICS-005F73?style=for-the-badge)
+![IoT](https://img.shields.io/badge/INTERNET_OF_THINGS-007F86?style=for-the-badge)
+![AI](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-303F9F?style=for-the-badge)
+![Automation](https://img.shields.io/badge/AUTOMATION-006B75?style=for-the-badge)
+
+### 🖥️ Development & Engineering Tools
 
 ![Git](https://skillicons.dev/icons?i=git)
 ![GitHub](https://skillicons.dev/icons?i=github)
@@ -48,54 +63,58 @@
 
 ---
 
-## ⚡ CURRENTLY EXPLORING
+## ◈ 03 / ACTIVE ENGINEERING INTERESTS
 
-![Animated Focus](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=750&height=60&lines=Embedded+Firmware+Development;Advanced+Microcontrollers;Robotics+%26+Automation;IoT+%26+Smart+Systems;AI+%26+Computer+Vision;Real+World+Hardware+Innovation)
-
----
-
-## 📊 GITHUB PERFORMANCE
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aswin-mankara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aswin-mankara&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF)
-
-![Contribution Streak](https://github-readme-streak-stats.herokuapp.com/?user=aswin-mankara&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF)
+![Engineering Focus](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=850&height=60&lines=%3E+EMBEDDED+FIRMWARE+DEVELOPMENT;%3E+UART+%7C+SPI+%7C+I2C+COMMUNICATION;%3E+CAN+BUS+%26+MODBUS+RTU;%3E+REAL+TIME+OPERATING+SYSTEMS;%3E+ROBOTICS+%26+MOTION+CONTROL;%3E+AI+%26+COMPUTER+VISION)
 
 ---
 
-## 🏆 GITHUB TROPHIES
+## ◈ 04 / FEATURED ENGINEERING PROJECTS
+
+### 🤖 HERA — AI Powered Robotic Assistant
+
+An intelligent robotic assistant developed around ESP32 microcontrollers, voice interaction, touchscreen control and expressive robotic interfaces.
+
+[![Explore HERA](https://img.shields.io/badge/OPEN_HERA_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/aswin-mankara/HERA-AI-Robot)
+
+### 🔧 Other Engineering Projects
+
+Explore my work in embedded systems, robotics, wireless communication, IoT and automation.
+
+[![Explore Repositories](https://img.shields.io/badge/VIEW_ALL_ENGINEERING_PROJECTS-101820?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/aswin-mankara?tab=repositories)
+
+---
+
+## ◈ 05 / GITHUB PERFORMANCE MONITOR
+
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=aswin-mankara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=06121D&title_color=00E5FF&icon_color=00E5FF&text_color=C8DCE8)
+
+![Language Distribution](https://github-readme-stats.vercel.app/api/top-langs/?username=aswin-mankara&layout=compact&theme=tokyonight&hide_border=true&bg_color=06121D&title_color=00E5FF&text_color=C8DCE8)
+
+![Contribution Streak](https://github-readme-streak-stats.herokuapp.com/?user=aswin-mankara&theme=tokyonight&hide_border=true&background=06121D&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF)
+
+---
+
+## ◈ 06 / ENGINEERING ACHIEVEMENTS
 
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=aswin-mankara&theme=algolia&no-frame=true&no-bg=true&margin-w=8)
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## ◈ 07 / CONNECT TO MY NETWORK
 
-### 🤖 HERA – AI Powered Robotic Assistant
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aswin-mankara-334146275/)
 
-An AI-powered robotic assistant combining embedded systems, touchscreen interaction, facial expressions and intelligent voice communication.
-
-[![Explore HERA](https://img.shields.io/badge/EXPLORE_HERA_AI_ROBOT-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aswin-mankara/HERA-AI-Robot)
-
-### 🔧 More Engineering Projects
-
-Explore my other embedded systems, robotics, IoT and automation projects.
-
-[![All Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aswin-mankara?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/aswin-mankara)
 
 ---
 
-## 🌐 CONNECT WITH ME
+![Circuit Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06121D,40:07516A,100:00D9FF&height=150&section=footer&animation=twinkling)
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aswin-mankara-334146275/)
+<p align="center">
+  <b>⚡ ENGINEER THE FUTURE. BUILD THE IMPOSSIBLE. ⚡</b>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aswin-mankara)
-
----
-
-![Animated Footer](https://capsule-render.vercel.app/api?type=waving&color=0:080D16,50:087E9E,100:00E5FF&height=130&section=footer)
-
-**ENGINEER • INNOVATOR • BUILDER**
-
-*Building. Learning. Innovating.*
+<p align="center">
+  <i>DESIGNED WITH CURIOSITY • BUILT WITH ENGINEERING</i>
+</p>
