@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Aswin Mankara, Electronics and Communication Engineer" width="100%">
+<img src="header.svg" alt="Aswin Mankara, Electronics and Communication Engineer" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Embedded+Firmware+Development;Robotics+%26+Motion+Control;Real-Time+Operating+Systems;AI+%26+Computer+Vision" alt="Areas of focus">
 
@@ -12,7 +12,7 @@
 
 ---
 
-## `01` // System Profile
+## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%E2%9A%A1+01+%2F%2F+SYSTEM+PROFILE" alt="01 System Profile">
 
 > **Building intelligent hardware through electronics, embedded programming and engineering innovation.**
 
@@ -27,7 +27,7 @@ intelligence : [Artificial Intelligence, Computer Vision]
 approach : Prototype real hardware for real-world problems
 ```
 
-## `02` // Engineering Pipeline
+## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%94%81+02+%2F%2F+ENGINEERING+PIPELINE" alt="02 Engineering Pipeline">
 
 ```mermaid
 flowchart LR
@@ -37,7 +37,7 @@ flowchart LR
     D -. feedback .-> A
 ```
 
-## `03` // Technology Matrix
+## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%A7%A9+03+%2F%2F+TECHNOLOGY+MATRIX" alt="03 Technology Matrix">
 
 | Layer | Technologies |
 |:--|:--|
@@ -51,7 +51,7 @@ flowchart LR
 <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode,linux" alt="C, C++, Python, Arduino, Git, GitHub, VS Code, Linux">
 </div>
 
-## `04` // Flagship Project
+## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%9A%80+04+%2F%2F+FLAGSHIP+PROJECT" alt="04 Flagship Project">
 
 ### 🤖 HERA: AI-Powered Robotic Assistant
 
@@ -63,7 +63,7 @@ An intelligent robotic assistant built around ESP32 microcontrollers.
 
 [![Open HERA](https://img.shields.io/badge/OPEN_HERA_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/aswin-mankara/HERA-AI-Robot)
 
-## `05` // Telemetry
+## <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1500&color=00E5FF&vCenter=true&repeat=false&width=600&height=45&lines=%F0%9F%93%A1+05+%2F%2F+TELEMETRY" alt="05 Telemetry">
 
 <div align="center">
 
