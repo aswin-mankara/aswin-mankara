@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="430" viewBox="0 0 1400 430">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06121d"/><stop offset=".55" stop-color="#0a2639"/><stop offset="1" stop-color="#06121d"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#087c9b"/><stop offset=".5" stop-color="#35dcff"/><stop offset="1" stop-color="#087c9b"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1400" height="430" rx="22" fill="url(#bg)" stroke="#17617a" stroke-width="2"/>
+<g fill="none" stroke="#12627d" stroke-width="2" opacity=".9">
+ <path d="M0 70 H170 L210 110 H310 M1400 70 H1230 L1190 110 H1090 M0 350 H190 L230 310 H340 M1400 350 H1210 L1170 310 H1060"/>
+ <path d="M80 0 V55 L110 85 H180 M1320 0 V55 L1290 85 H1220 M80 430 V375 L110 345 H180 M1320 430 V375 L1290 345 H1220"/>
+</g>
+<g stroke="#35dcff" fill="none" filter="url(#glow)" opacity=".95">
+ <path d="M80 150 H260 L300 190 H410 M1320 150 H1140 L1100 190 H990" stroke-width="2"/>
+ <path d="M100 275 H250 L285 240 H390 M1300 275 H1150 L1115 240 H1010" stroke-width="2"/>
+ <circle cx="260" cy="150" r="5" fill="#35dcff"/><circle cx="1140" cy="150" r="5" fill="#35dcff"/>
+</g>
+<g transform="translate(95 165)" stroke="#35dcff" fill="none" stroke-width="5">
+ <rect x="0" y="0" width="110" height="110" rx="10"/><rect x="25" y="25" width="60" height="60" rx="5"/>
+ <path d="M20 -18 V0 M45 -18 V0 M70 -18 V0 M95 -18 V0 M20 110 V128 M45 110 V128 M70 110 V128 M95 110 V128 M-18 20 H0 M-18 45 H0 M-18 70 H0 M-18 95 H0 M110 20 H128 M110 45 H128 M110 70 H128 M110 95 H128"/>
+</g>
+<g transform="translate(1195 165)" stroke="#35dcff" fill="none" stroke-width="5">
+ <rect x="0" y="0" width="110" height="110" rx="10"/><rect x="25" y="25" width="60" height="60" rx="5"/>
+ <path d="M20 -18 V0 M45 -18 V0 M70 -18 V0 M95 -18 V0 M20 110 V128 M45 110 V128 M70 110 V128 M95 110 V128 M-18 20 H0 M-18 45 H0 M-18 70 H0 M-18 95 H0 M110 20 H128 M110 45 H128 M110 70 H128 M110 95 H128"/>
+</g>
+<text x="700" y="112" text-anchor="middle" fill="#35dcff" font-family="monospace" font-size="18" letter-spacing="5">ELECTRONICS • EMBEDDED SYSTEMS • ROBOTICS • IoT</text>
+<text x="700" y="205" text-anchor="middle" fill="#f2f9ff" font-family="Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="2">ASWIN <tspan fill="#35dcff">MANKARA</tspan></text>
+<text x="700" y="260" text-anchor="middle" fill="#d1e4ef" font-family="Arial,sans-serif" font-size="27">Building Intelligent Hardware Solutions</text>
+<path d="M420 290 H980" stroke="url(#cyan)" stroke-width="4" filter="url(#glow)"/>
+<g fill="#c5dbe8" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">
+ <text x="350" y="355">EMBEDDED</text><text x="350" y="379">SYSTEMS</text>
+ <text x="525" y="367">MICROCONTROLLERS</text>
+ <text x="700" y="367">ROBOTICS</text>
+ <text x="875" y="367">IoT &amp; AI</text>
+ <text x="1050" y="367">AUTOMATION</text>
+</g>
+<path d="M270 397 H1130" stroke="#17617a" stroke-width="1"/>
+</svg>
